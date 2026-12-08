@@ -337,13 +337,6 @@ Terms of use: https://honeylabs.net/feed/about
 - https://feeds.offseq.com/mirage-feed/latest/urls-7d.txt
 - https://feeds.offseq.com/mirage-feed/latest/cves-7d.csv
 
-# CTI Forecast
-- https://ctiforecast.com/feeds/public/ip.txt
-- https://ctiforecast.com/feeds/public/domain.txt
-- https://ctiforecast.com/feeds/public/sha256.txt
-  
-Terms of use: https://ctiforecast.com/en/terms
-
 # Agentic Attack Detections
 - https://raw.githubusercontent.com/ThreatDefence/agentic-attack-detections/main/feeds/ipv4.txt
 - https://raw.githubusercontent.com/ThreatDefence/agentic-attack-detections/main/feeds/domains.txt

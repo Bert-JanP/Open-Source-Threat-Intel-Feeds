@@ -169,3 +169,4 @@ Agentic Attack Detections;Domains tied to AI agent attack frameworks (ARTEX, Cai
 Agentic Attack Detections;URLs tied to AI agent attack frameworks (ARTEX, Cairn, PentAGI and others) in public reporting.;URL;https://raw.githubusercontent.com/ThreatDefence/agentic-attack-detections/main/feeds/urls.txt;Active
 Agentic Attack Detections;SHA-256 hashes of files tied to AI agent attack frameworks (ARTEX, PentAGI, Hermes Agent and others) in public reporting.;SHA256;https://raw.githubusercontent.com/ThreatDefence/agentic-attack-detections/main/feeds/sha256.txt;Active
 Agentic Attack Detections;MD5 hashes of files tied to the CyberStrikeAI attack framework in public reporting.;MD5;https://raw.githubusercontent.com/ThreatDefence/agentic-attack-detections/main/feeds/md5.txt;Active
+WhatCyber;New CISA KEV entries with due date, ransomware use, CVSS and EPSS (50 newest, JSON);CVEID;https://www.whatcyber.com/feeds/kev.json;Active

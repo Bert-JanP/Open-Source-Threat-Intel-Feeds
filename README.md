@@ -42,7 +42,7 @@ Vendor;Description;Category;Url;FeedStatus
 
 ## Catalog at a glance
 
-The catalog currently contains **170 feed entries** across the following indicator categories:
+The catalog currently contains **171 feed entries** across the following indicator categories:
 
 | Category | Count |
 | --- | --- |
@@ -53,7 +53,7 @@ The catalog currently contains **170 feed entries** across the following indicat
 | SHA256 | 11 |
 | SSL | 1 |
 | URL | 26 |
-| CVEID | 5 |
+| CVEID | 6 |
 | RANSOMWARELEAK | 1 |
 | JA3 | 1 |
 | NamePipe | 1 |
@@ -242,6 +242,9 @@ Terms of Service: https://www.blocklist.de/en/index.html
 
 # eCrimeLabs 
 - https://feeds.ecrimelabs.net/data/metasploit-cve
+
+# WhatCyber
+- https://www.whatcyber.com/feeds/kev.json - JSON
 
 # MISP Feed CERT-FR
 - https://misp.cert.ssi.gouv.fr/feed-misp/hashes.csv

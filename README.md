@@ -42,12 +42,12 @@ Vendor;Description;Category;Url;FeedStatus
 
 ## Catalog at a glance
 
-The catalog currently contains **170 feed entries** across the following indicator categories:
+The catalog currently contains **171 feed entries** across the following indicator categories:
 
 | Category | Count |
 | --- | --- |
 | DNS | 23 |
-| IP | 83 |
+| IP | 84 |
 | MD5 | 13 |
 | SHA1 | 5 |
 | SHA256 | 11 |
@@ -350,6 +350,12 @@ Terms of use: https://ctiforecast.com/en/terms
 - https://raw.githubusercontent.com/ThreatDefence/agentic-attack-detections/main/feeds/urls.txt
 - https://raw.githubusercontent.com/ThreatDefence/agentic-attack-detections/main/feeds/sha256.txt
 - https://raw.githubusercontent.com/ThreatDefence/agentic-attack-detections/main/feeds/md5.txt
+
+# Public Mosaic
+- https://publicmosaic.com/
+- https://publicmosaic.com/feed/iocs.csv
+
+Terms of use: https://publicmosaic.com/terms-of-service
 
 # VPN
 - https://github.com/X4BNet/lists_vpn/tree/main

@@ -42,12 +42,12 @@ Vendor;Description;Category;Url;FeedStatus
 
 ## Catalog at a glance
 
-The catalog currently contains **171 feed entries** across the following indicator categories:
+The catalog currently contains **172 feed entries** across the following indicator categories:
 
 | Category | Count |
 | --- | --- |
 | DNS | 23 |
-| IP | 84 |
+| IP | 85 |
 | MD5 | 13 |
 | SHA1 | 5 |
 | SHA256 | 11 |
@@ -354,6 +354,7 @@ Terms of use: https://ctiforecast.com/en/terms
 # Public Mosaic
 - https://publicmosaic.com/
 - https://publicmosaic.com/feed/iocs.csv
+- https://publicmosaic.com/feed/c2-ips.txt
 
 Terms of use: https://publicmosaic.com/terms-of-service
 

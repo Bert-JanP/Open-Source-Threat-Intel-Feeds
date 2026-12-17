@@ -42,15 +42,13 @@ Vendor;Description;Category;Url;FeedStatus
 
 ## Catalog at a glance
 
-The catalog currently contains **172 feed entries** across the following indicator categories:
-
 | Category | Count |
 | --- | --- |
-| DNS | 23 |
-| IP | 85 |
+| DNS | 22 |
+| IP | 84 |
+| SHA256 | 11 |
 | MD5 | 13 |
 | SHA1 | 5 |
-| SHA256 | 12 |
 | SSL | 1 |
 | URL | 26 |
 | CVEID | 5 |

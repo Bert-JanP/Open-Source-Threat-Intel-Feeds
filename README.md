@@ -50,7 +50,7 @@ The catalog currently contains **172 feed entries** across the following indicat
 | IP | 85 |
 | MD5 | 13 |
 | SHA1 | 5 |
-| SHA256 | 11 |
+| SHA256 | 12 |
 | SSL | 1 |
 | URL | 26 |
 | CVEID | 5 |
@@ -141,6 +141,11 @@ Community contributions keep this catalog useful and current.
 - https://sslbl.abuse.ch/blacklist/ja3_fingerprints.csv
 
 Terms of Service: https://sslbl.abuse.ch/blacklist/, https://feodotracker.abuse.ch/blocklist/
+
+# acidripp.com
+- https://cybersecurity.acidripp.com/feed/malware/hashes.txt
+
+Terms of Service: https://cybersecurity.acidripp.com/en/threat-feed/
 
 # Blocklist.de
 - https://lists.blocklist.de/lists/all.txt

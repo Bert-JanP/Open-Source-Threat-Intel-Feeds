@@ -1,7 +1,7 @@
 | Category | Count |
 | --- | --- |
 | DNS | 23 |
-| IP | 83 |
+| IP | 85 |
 | MD5 | 13 |
 | SHA1 | 5 |
 | SHA256 | 11 |

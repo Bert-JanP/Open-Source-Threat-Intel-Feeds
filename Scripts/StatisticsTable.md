@@ -1,10 +1,10 @@
 | Category | Count |
 | --- | --- |
-| DNS | 27 |
-| IP | 99 |
+| DNS | 26 |
+| IP | 100 |
+| SHA256 | 13 |
 | MD5 | 14 |
 | SHA1 | 6 |
-| SHA256 | 13 |
 | SSL | 1 |
 | URL | 29 |
 | CVEID | 5 |

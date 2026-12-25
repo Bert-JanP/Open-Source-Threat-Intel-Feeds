@@ -45,7 +45,7 @@ Vendor;Description;Category;Url;FeedStatus
 | Category | Count |
 | --- | --- |
 | DNS | 22 |
-| IP | 84 |
+| IP | 86 |
 | SHA256 | 11 |
 | MD5 | 13 |
 | SHA1 | 5 |
@@ -353,6 +353,13 @@ Terms of use: https://honeylabs.net/feed/about
 - https://publicmosaic.com/feed/c2-ips.txt
 
 Terms of use: https://publicmosaic.com/terms-of-service
+
+# Vetter
+- https://vetter.sh/
+- https://vetter.sh/lists/vetter-all-7d.txt
+- https://vetter.sh/lists/vetter-all-30d.txt
+
+Terms of use: https://vetter.sh/terms.html
 
 # VPN
 - https://github.com/X4BNet/lists_vpn/tree/main

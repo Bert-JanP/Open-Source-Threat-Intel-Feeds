@@ -45,7 +45,7 @@ Vendor;Description;Category;Url;FeedStatus
 | Category | Count |
 | --- | --- |
 | DNS | 22 |
-| IP | 86 |
+| IP | 88 |
 | SHA256 | 11 |
 | MD5 | 13 |
 | SHA1 | 5 |
@@ -369,6 +369,8 @@ Terms of use: https://vetter.sh/terms.html
 # Tor
 - https://www.dan.me.uk/torlist/?full
 - https://www.dan.me.uk/torlist/?exit
+- https://raw.githubusercontent.com/internetdata/tor-ip-database/main/tor-ipv4.txt
+- https://raw.githubusercontent.com/internetdata/tor-ip-database/main/tor-ipv6.txt
 
 # Ransomware Live
 - https://api.ransomware.live/allcyberattacks

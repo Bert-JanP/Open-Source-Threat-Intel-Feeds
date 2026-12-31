@@ -7,7 +7,7 @@
 | SHA1 | 5 |
 | SSL | 1 |
 | URL | 26 |
-| CVEID | 5 |
+| CVEID | 6 |
 | RANSOMWARELEAK | 1 |
 | JA3 | 1 |
 | NamePipe | 1 |

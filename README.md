@@ -51,7 +51,7 @@ Vendor;Description;Category;Url;FeedStatus
 | SHA1 | 5 |
 | SSL | 1 |
 | URL | 26 |
-| CVEID | 5 |
+| CVEID | 6 |
 | RANSOMWARELEAK | 1 |
 | JA3 | 1 |
 | NamePipe | 1 |
@@ -144,6 +144,11 @@ Terms of Service: https://sslbl.abuse.ch/blacklist/, https://feodotracker.abuse.
 - https://cybersecurity.acidripp.com/feed/malware/hashes.txt
 
 Terms of Service: https://cybersecurity.acidripp.com/en/threat-feed/
+
+# Actively Exploited
+- https://raw.githubusercontent.com/activelyexploited/exploited-vulnerabilities/main/data/not-in-cisa-kev.csv
+
+Terms of Service: https://github.com/activelyexploited/exploited-vulnerabilities/blob/main/LICENSE
 
 # Blocklist.de
 - https://lists.blocklist.de/lists/all.txt
